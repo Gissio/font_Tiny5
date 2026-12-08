@@ -207,8 +207,8 @@ MARKS = {
     "\u0310": ("top", 0),  # Candrabindu
     "\u0311": ("top", 0),  # Inverted breve
     "\u0312": ("top", 0),  # Turned comma above
-    "\u0313": ("top", 0),  # Comma above
-    "\u0314": ("top", 0),  # Reversed comma above
+    "\u0313": ("top", 2),  # Comma above
+    "\u0314": ("top", 2),  # Reversed comma above
     "\u0315": ("topRight", 0),  # Comma above right
     "\u031b": ("horn", 0),  # Horn for Vietnamese
     "\u0320": ("bottom", 0),  # Minus sign below
@@ -230,7 +230,7 @@ MARKS = {
     "\u0337": ("center", 0),  # Short solidus overlay
     "\u0338": ("center", 0),  # Long solidus overlay
     "\u0342": ("top", 2),  # Perispomeni for Greek
-    "\u0343": ("top", 0),  # Koronis for Greek
+    "\u0343": ("top", 2),  # Koronis for Greek
     "\u0344": ("top", 0),  # Dialytika tonos for Greek
     "\u0345": ("bottom", 0),  # Ypogegrammeni for Greek
     "\u0358": ("topRight", 0),  # Dot above right
@@ -243,6 +243,60 @@ MARKS = {
     "\u1dc6": ("top", 0),  # Macron grave
     "\u1dc7": ("top", 0),  # Acute macron
     "\u1dca": ("bottom", 0),  # Small r below
+    # Cyrillic
+    "\u0483": ("top", 0),  # Titlo
+    "\u0484": ("top", 0),  # Palatalization
+    "\u0485": ("top", 0),  # Dasia pneumata
+    "\u0486": ("top", 0),  # Psili pneumata
+    "\u0487": ("top", 0),  # Pokrytie
+    "\ua66f": ("top", 0),  # Vzmet
+    "\ua67c": ("top", 0),  # Kavyka
+    "\ua67d": ("top", 0),  # Payerok
+    "\ufe2e": ("top", 0),  # Titlo left half
+    "\ufe2f": ("top", 0),  # Titlo right half
+    # Cyrillic letters above
+    "\u2de0": ("top", 0),  # Be
+    "\u2de1": ("top", 0),  # Ve
+    "\u2de2": ("top", 0),  # Ghe
+    "\u2de3": ("top", 0),  # De
+    "\u2de4": ("top", 0),  # Zhe
+    "\u2de5": ("top", 0),  # Ze
+    "\u2de6": ("top", 0),  # Ka
+    "\u2de7": ("top", 0),  # El
+    "\u2de8": ("top", 0),  # Em
+    "\u2de9": ("top", 0),  # En
+    "\u2dea": ("top", 0),  # O
+    "\u2deb": ("top", 0),  # Pe
+    "\u2dec": ("top", 0),  # Er
+    "\u2ded": ("top", 0),  # Es
+    "\u2dee": ("top", 0),  # Te
+    "\u2def": ("top", 0),  # Ha
+    "\u2df0": ("top", 0),  # Tse
+    "\u2df1": ("top", 0),  # Che
+    "\u2df2": ("top", 0),  # Sha
+    "\u2df3": ("top", 0),  # Shcha
+    "\u2df4": ("top", 0),  # Fita
+    "\u2df5": ("top", 0),  # Es-te
+    "\u2df6": ("top", 0),  # A
+    "\u2df7": ("top", 0),  # Ie
+    "\u2df8": ("top", 0),  # Djerv
+    "\u2df9": ("top", 0),  # Monograph uk
+    "\u2dfa": ("top", 0),  # Yat
+    "\u2dfb": ("top", 0),  # Yu
+    "\u2dfc": ("top", 0),  # Iotified a
+    "\u2dfd": ("top", 0),  # Little yus
+    "\u2dfe": ("top", 0),  # Big yus
+    "\u2dff": ("top", 0),  # Iotified big yus
+    "\ua674": ("top", 0),  # Ukrainian ie
+    "\ua675": ("top", 0),  # I
+    "\ua676": ("top", 0),  # Yi
+    "\ua677": ("top", 0),  # U
+    "\ua678": ("top", 0),  # Hard sign
+    "\ua679": ("top", 0),  # Yeru
+    "\ua67a": ("top", 0),  # Soft sign
+    "\ua67b": ("top", 0),  # Omega
+    "\ua69e": ("top", 0),  # Ef
+    "\ua69f": ("top", 0),  # Iotified e
     # Hebrew accents (cantillation marks)
     "\u0591": ("bottom", 0),  # Etnahta
     "\u0592": ("top", 0),  # Segol

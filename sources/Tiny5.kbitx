@@ -12,9 +12,9 @@
 <name id="0" value="Copyright 2026 The Tiny5 Project Authors (https://github.com/Gissio/font_Tiny5)"/>
 <name id="1" value="Tiny5"/>
 <name id="2" value="Regular"/>
-<name id="3" value="3.002;KBnP;Tiny5-Regular"/>
+<name id="3" value="3.003;KBnP;Tiny5-Regular"/>
 <name id="4" value="Tiny5 Regular"/>
-<name id="5" value="3.002"/>
+<name id="5" value="3.003"/>
 <name id="6" value="Tiny5"/>
 <name id="8" value="Stefan Schmidt Art"/>
 <name id="9" value="Stefan Schmidt"/>
@@ -1062,11 +1062,11 @@
 <g u="1366" x="0" y="5" w="5" d="BQTCAP8CQgNCAsL/AEQB"/>
 <g u="1369" x="0" y="5" w="3" d="AgLC/wBC"/>
 <g u="1370" x="0" y="5" w="3" d="AgJCwgD/"/>
-<g u="1371" x="0" y="6" w="3" d="AgIBQgE"/>
-<g u="1372" x="0" y="6" w="4" d="AgMCQwE"/>
-<g u="1373" x="0" y="6" w="3" d="AgJBAkE"/>
-<g u="1374" x="0" y="6" w="4" d="AwPFAP8A/wBCAg"/>
-<g u="1375" x="0" y="6" w="5" d="AgRBBEM"/>
+<g u="1371" x="0" y="5" w="3" d="AgIBQgE"/>
+<g u="1372" x="0" y="5" w="4" d="AgMCQwE"/>
+<g u="1373" x="0" y="5" w="3" d="AgJBAkE"/>
+<g u="1374" x="0" y="5" w="4" d="AwPFAP8A/wBCAg"/>
+<g u="1375" x="0" y="6" w="5" d="AgRBA0Q"/>
 <g u="1376" x="0" y="4" w="6" d="BAVExQD/AP8AQsMA/wBCxAD/AP8"/>
 <g u="1377" x="0" y="4" w="6" d="BAXE/wD/AELDAP8AQsUA/wD/AEQ"/>
 <g u="1378" x="0" y="4" w="4" d="BQNCwwD/AEICRAI"/>
@@ -1113,6 +1113,43 @@
 <g u="1421" x="0" y="5" w="6" d="BQUBQwFCAUPDAP8AQwFCAUMB"/>
 <g u="1422" x="0" y="5" w="6" d="BQUBQ8UA/wD/AEMBQ8UA/wD/AEMB"/>
 <g u="1423" x="0" y="5" w="5" d="BQQBQsIA/wJBA0ECQgNB"/>
+<g u="1470" x="0" y="4" w="4" d="AQND"/>
+<g u="1472" x="0" y="6" w="2" d="BwFH"/>
+<g u="1475" x="0" y="4" w="2" d="BAFBAkE"/>
+<g u="1478" x="0" y="4" w="4" d="BANCwgD/AkECQw"/>
+<g u="1488" x="0" y="4" w="6" d="BAVBA8P/AP8CQgFCwgD/A0E"/>
+<g u="1489" x="0" y="4" w="6" d="BAVEBEEEwv8ARQ"/>
+<g u="1490" x="0" y="4" w="4" d="BANCAkECxf8A/wD/"/>
+<g u="1491" x="0" y="4" w="6" d="BAVFA0EEQQTC/wA"/>
+<g u="1492" x="0" y="4" w="6" d="BAVEBUIDQgNB"/>
+<g u="1493" x="0" y="4" w="3" d="BAJCxgD/AP8A/w"/>
+<g u="1494" x="0" y="4" w="4" d="BANDAsP/AP8Cwv8A"/>
+<g u="1495" x="0" y="4" w="6" d="BAVEwgD/A0IDQgNB"/>
+<g u="1496" x="0" y="4" w="6" d="BAVBAsb/AP8A/wBCA8L/AEMB"/>
+<g u="1497" x="0" y="4" w="3" d="AgJCwgD/"/>
+<g u="1498" x="0" y="4" w="6" d="BQVEBUEEQQRBBEE"/>
+<g u="1499" x="0" y="4" w="6" d="BAVEBUEERg"/>
+<g u="1500" x="0" y="5" w="6" d="BQVBBEUEQQNBA0EC"/>
+<g u="1501" x="0" y="4" w="6" d="BAVEwgD/A0IDRg"/>
+<g u="1502" x="0" y="4" w="6" d="BAXC/wBCAkECQgNCAUM"/>
+<g u="1503" x="0" y="4" w="3" d="BQJCyAD/AP8A/wD/"/>
+<g u="1504" x="0" y="4" w="4" d="BAMBQgJBAkQ"/>
+<g u="1505" x="0" y="4" w="6" d="BAVEAkECQgPC/wBDAQ"/>
+<g u="1506" x="0" y="4" w="6" d="BAVBA8P/AP8Cw/8A/wJFAQ"/>
+<g u="1507" x="0" y="4" w="6" d="BQVEwgD/A8P/AP8CQQRBBEE"/>
+<g u="1508" x="0" y="4" w="6" d="BAVEAUICQQRFAQ"/>
+<g u="1509" x="0" y="4" w="6" d="BQVBA8X/AP8A/wNBBEEEQQI"/>
+<g u="1510" x="0" y="4" w="6" d="BAVBA8X/AP8A/wNBAkQB"/>
+<g u="1511" x="0" y="4" w="6" d="BQVFBEIDQgFCwgD/BA"/>
+<g u="1512" x="0" y="4" w="6" d="BAVEBUEEQQRB"/>
+<g u="1513" x="0" y="4" w="6" d="BAXE/wD/AEMCQgPC/wBDAQ"/>
+<g u="1514" x="0" y="4" w="6" d="BAVEAkECw/8A/wJDAkE"/>
+<g u="1519" x="0" y="6" w="4" d="BAPCAP8CxP8A/wBCwgD/"/>
+<g u="1520" x="0" y="4" w="4" d="BAPC/wBCAUIBQsIA/w"/>
+<g u="1521" x="0" y="4" w="4" d="BAPC/wBCwgD/AkECQQ"/>
+<g u="1522" x="0" y="4" w="4" d="AgPC/wBCwgD/"/>
+<g u="1523" x="0" y="4" w="3" d="AgIBQgE"/>
+<g u="1524" x="0" y="4" w="5" d="AgTDAP8AQsMA/wA"/>
 <g u="3647" x="0" y="6" w="5" d="BwTCAP8CQwFCAUQBQgFEAkEC"/>
 <g u="7305" x="0" y="5" w="6" d="BQVDA0EEQwJBAsL/AEMB"/>
 <g u="7306" x="0" y="4" w="5" d="BARDAkICxP8A/wBCAQ"/>
@@ -3629,8 +3666,8 @@
 <g u="11789" x="0" y="5" w="4" d="AwMCxf8A/wD/Ag"/>
 <g u="11790" x="0" y="5" w="6" d="BQUCQQPE/wD/AEXEAP8A/wNBAg"/>
 <g u="11791" x="0" y="-1" w="6" d="AQVF"/>
-<g u="11792" x="0" y="-1" w="6" d="AQVF"/>
-<g u="11793" x="0" y="-1" w="6" d="AQVF"/>
+<g u="11792" x="0" y="-1" w="6" d="AgVGBA"/>
+<g u="11793" x="0" y="-1" w="6" d="AgVFBEE"/>
 <g u="11794" x="0" y="3" w="3" d="AwJBAkIB"/>
 <g u="11795" x="0" y="5" w="4" d="BQMCQscA/wD/AP8AQgI"/>
 <g u="11796" x="0" y="4" w="4" d="BAMCQQJDAkI"/>

@@ -12,9 +12,9 @@
 <name id="0" value="Copyright 2026 The Tiny5 Project Authors (https://github.com/Gissio/font_Tiny5)"/>
 <name id="1" value="Tiny5 Duo"/>
 <name id="2" value="Regular"/>
-<name id="3" value="3.002;KBnP;Tiny5 Duo-Regular"/>
+<name id="3" value="3.003;KBnP;Tiny5 Duo-Regular"/>
 <name id="4" value="Tiny5 Duo Regular"/>
-<name id="5" value="3.002"/>
+<name id="5" value="3.003"/>
 <name id="6" value="Tiny5"/>
 <name id="8" value="Stefan Schmidt Art"/>
 <name id="9" value="Stefan Schmidt"/>
@@ -1113,6 +1113,43 @@
 <g u="1421" x="0" y="5" w="6" d="BQUBQwFCAUPDAP8AQwFCAUMB"/>
 <g u="1422" x="0" y="5" w="6" d="BQUBQ8UA/wD/AEMBQ8UA/wD/AEMB"/>
 <g u="1423" x="0" y="5" w="6" d="BQUBQwFCAUIDQgJDA0I"/>
+<g u="1470" x="0" y="4" w="4" d="AQND"/>
+<g u="1472" x="0" y="6" w="2" d="BwFH"/>
+<g u="1475" x="0" y="4" w="3" d="BAJCBEI"/>
+<g u="1478" x="0" y="4" w="5" d="BARDAUICQgJE"/>
+<g u="1488" x="0" y="4" w="7" d="BAZCAkIBQgFEAUIBQgJC"/>
+<g u="1489" x="0" y="4" w="7" d="BAZFBEIEQgFG"/>
+<g u="1490" x="0" y="4" w="6" d="BAVDA0IDQgJCAUI"/>
+<g u="1491" x="0" y="4" w="7" d="BAZGA0IEQgRCAQ"/>
+<g u="1492" x="0" y="4" w="7" d="BAZFBUQCRAJC"/>
+<g u="1493" x="0" y="4" w="4" d="BANDAUIBQgFC"/>
+<g u="1494" x="0" y="4" w="5" d="BAREAkIBQgJCAQ"/>
+<g u="1495" x="0" y="4" w="7" d="BAZFAUICRAJEAkI"/>
+<g u="1496" x="0" y="4" w="9" d="BAhCAkMBQgFCAUQEQgFGAQ"/>
+<g u="1497" x="0" y="4" w="4" d="AgNDAUI"/>
+<g u="1498" x="0" y="4" w="7" d="BQZFBUIEQgRCBEI"/>
+<g u="1499" x="0" y="4" w="7" d="BAZFBUIESA"/>
+<g u="1500" x="0" y="5" w="7" d="BQZCBEYEQgNCA0IC"/>
+<g u="1501" x="0" y="4" w="7" d="BAZFAUICRAJI"/>
+<g u="1502" x="0" y="4" w="7" d="BAZCAUICQgFEAkQBQw"/>
+<g u="1503" x="0" y="4" w="4" d="BQNDAUIBQgFCAUI"/>
+<g u="1504" x="0" y="4" w="5" d="BAQBQwJCAkY"/>
+<g u="1505" x="0" y="4" w="7" d="BAZFAkIBRAJCAUQB"/>
+<g u="1506" x="0" y="4" w="7" d="BAZCAkIBQgFCAUIBRwE"/>
+<g u="1507" x="0" y="4" w="7" d="BQZFAUICQgFCAUIEQgRC"/>
+<g u="1508" x="0" y="4" w="7" d="BAZFAUMBQgRHAQ"/>
+<g u="1509" x="0" y="4" w="7" d="BQZCAkIBRANCBEIEQgI"/>
+<g u="1510" x="0" y="4" w="7" d="BAZCAkIBRANCAkUB"/>
+<g u="1511" x="0" y="4" w="7" d="BQZGBEQCRAFCAUIE"/>
+<g u="1512" x="0" y="4" w="7" d="BAZFBUIEQgRC"/>
+<g u="1513" x="0" y="4" w="9" d="BAhCAUIBRgJEBEIBRgE"/>
+<g u="1514" x="0" y="4" w="7" d="BAZFAkIBQgFCAUUBQg"/>
+<g u="1519" x="0" y="6" w="4" d="BAPCAP8CxP8A/wBCwgD/"/>
+<g u="1520" x="0" y="4" w="4" d="BAPC/wBCAUIBQsIA/w"/>
+<g u="1521" x="0" y="4" w="4" d="BAPC/wBCwgD/AkECQQ"/>
+<g u="1522" x="0" y="4" w="4" d="AgPC/wBCwgD/"/>
+<g u="1523" x="0" y="4" w="3" d="AgIBQgE"/>
+<g u="1524" x="0" y="4" w="5" d="AgTDAP8AQsMA/wA"/>
 <g u="3647" x="0" y="6" w="6" d="BwUCQQJEAUIBRgFCAUYDQQI"/>
 <g u="7305" x="0" y="5" w="7" d="BQZEA0IERAJCAUIBRAE"/>
 <g u="7306" x="0" y="4" w="7" d="BAZFAkQCQgFCAUQB"/>
@@ -3629,8 +3666,8 @@
 <g u="11789" x="0" y="5" w="4" d="AwMCxf8A/wD/Ag"/>
 <g u="11790" x="0" y="5" w="6" d="BQUCQQPE/wD/AEXEAP8A/wNBAg"/>
 <g u="11791" x="0" y="-1" w="6" d="AQVF"/>
-<g u="11792" x="0" y="-1" w="6" d="AQVF"/>
-<g u="11793" x="0" y="-1" w="6" d="AQVF"/>
+<g u="11792" x="0" y="-1" w="6" d="AgVGBA"/>
+<g u="11793" x="0" y="-1" w="6" d="AgVFBEE"/>
 <g u="11794" x="0" y="3" w="3" d="AwJBAkIB"/>
 <g u="11795" x="0" y="5" w="4" d="BQMCQscA/wD/AP8AQgI"/>
 <g u="11796" x="0" y="4" w="4" d="BAMCQQJDAkI"/>

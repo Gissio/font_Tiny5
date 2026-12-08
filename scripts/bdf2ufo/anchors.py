@@ -156,6 +156,12 @@ def build_default_anchors(bdf_font: BDFFont, anchors: dict) -> None:
     height and distance from its own alignment point. A mark thus lands
     aligned with the letter, at the height at which it is drawn.
 
+    Each mark then gets the base anchor of its own anchor (mark to mark), so
+    that a second mark of the same anchor stacks on it instead of overlapping
+    it: one row above its pixels for the marks above, one row below them for the
+    marks below, aligned with its mark anchor. The "center" marks (dagesh) do
+    not stack.
+
     Args:
         bdf_font: The BDF font object.
         anchors: Dictionary of glyph anchors, updated in place.
@@ -216,6 +222,23 @@ def build_default_anchors(bdf_font: BDFFont, anchors: dict) -> None:
                         + reference_offset
                     )
                     _log_added_default_anchor(kind, glyph_anchor_name, glyph_name)
+
+            if anchor_name == "center":
+                continue
+
+            for glyph_name in mark_glyph_names:
+                glyph_anchors = anchors[glyph_name]
+                if anchor_name in glyph_anchors:
+                    continue
+
+                glyph = bdf_font.glyphs[glyph_name]
+                height = glyph["bitmap"].shape[0]
+                mark_anchor = glyph_anchors[mark_anchor_name]
+                if anchor_name.startswith("top"):
+                    glyph_anchors[anchor_name] = mark_anchor + Vec2(0, height + 1)
+                else:
+                    glyph_anchors[anchor_name] = mark_anchor - Vec2(0, height + 1)
+                _log_added_default_anchor("mark-to-mark", anchor_name, glyph_name)
 
 
 def _get_mark_anchor_offset(mark_glyph: dict, anchor_name: str) -> Vec2:

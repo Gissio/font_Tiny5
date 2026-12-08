@@ -1215,8 +1215,8 @@ TERMINAL_LINES = [
     "",
     "$ fc-query --brief Tiny5",
     "    family: \"Tiny5\"",
-    "    glyphs: 4094",
-    "    languages: 974",
+    "    glyphs: 4129",
+    "    languages: 975",
     "    axes: weight width italic round bleed jitter",
     "    pixel-perfect render: multiples of 6 pt (8 px)",
     "$ setfont Tiny5",
@@ -1426,7 +1426,7 @@ MATRIX_MARGIN = 6               # and stops this far short of the right edge
 # As on a real 9-pin self test, the printable character set streams line
 # after line in a continuous wrap; an international section follows.
 CHARSET_STREAM = "".join(chr(code) for code in range(33, 127))
-ROLLING_LINES = 4
+ROLLING_LINES = 3
 INTL_LINES = [
     # Vietnamese first: its tall diacritic stacks rise into the blank
     # separator line above
@@ -1437,9 +1437,11 @@ INTL_LINES = [
     "Fürge rőt róka túlszökik zsíros étkű kutyán.",
     "Эх, чужак, общий съём цен шляп (юфть) – вдрызг!",
     "Γκόλφω, βάδιζε μπροστά ξανθή ψυχή!",
+    # Hebrew last, in logical order: the text layout sets it right to left
+    "עטלף אבק נס דרך מזגן שהתפוצץ כי חם",
 ]
 # Duo sets too wide for most of these, so it prints shorter lines in the
-# same languages; the Greek pangram fits, and stays
+# same languages; the Greek and Hebrew pangrams fit, and stay
 INTL_LINES_DUO = [
     "Tôi có thể ăn thủy tinh mà không hại gì.",
     "¿Qué? ¡El pingüino añoraba el frío!",
@@ -1448,6 +1450,7 @@ INTL_LINES_DUO = [
     "Árvíztűrő tükörfúrógép.",
     "Эх, чужак, общий съём цен шляп!",
     "Γκόλφω, βάδιζε μπροστά ξανθή ψυχή!",
+    "עטלף אבק נס דרך מזגן שהתפוצץ כי חם",
 ]
 
 

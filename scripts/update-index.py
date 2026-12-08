@@ -5,7 +5,7 @@
 #
 # Glyphs are ordered for finding, not by code point: letters by script and
 # case, each base letter followed by its variants (accented, stroked, turned,
-# ...), then marks, numbers, symbols and text-mode graphics.
+# final, ...), then marks, numbers, symbols and text-mode graphics.
 import argparse
 import json
 import os
@@ -30,7 +30,11 @@ SCRIPT_NAMES = {
     "Grek": "Greek",
     "Cyrl": "Cyrillic",
     "Armn": "Armenian",
+    "Hebr": "Hebrew",
 }
+
+# Scripts without case: their letters are one section
+UNICASE_SCRIPTS = {"Hebr"}
 
 # First letter and last letter of each script's basic alphabet: base letters in
 # these ranges come first, in code point order.
@@ -39,6 +43,7 @@ CORE_LETTERS = {
     "Grek": [(0x391, 0x3A9), (0x3B1, 0x3C9)],
     "Cyrl": [(0x410, 0x42F), (0x430, 0x44F)],
     "Armn": [(0x531, 0x556), (0x561, 0x586)],
+    "Hebr": [(0x5D0, 0x5EA)],
 }
 
 # Unnamed private use characters
@@ -85,12 +90,22 @@ POWERLINE_NAMES = {
     0xE0D7: "POWERLINE LEFT HARD DIVIDER INVERSE",
 }
 
+
+def get_script_sections(script, script_name):
+    """Returns the letter sections of a script, in page order."""
+    if script in UNICASE_SCRIPTS:
+        kinds = ("letters", "other")
+    else:
+        kinds = ("uppercase", "lowercase", "small capitals", "other")
+    return [f"{script_name} {kind}" for kind in kinds]
+
+
 # Sections in page order. Letter sections are added per script.
 SECTIONS = (
     [
-        f"{script_name} {kind}"
-        for script_name in SCRIPT_NAMES.values()
-        for kind in ("uppercase", "lowercase", "small capitals", "other")
+        section
+        for script, script_name in SCRIPT_NAMES.items()
+        for section in get_script_sections(script, script_name)
     ]
     + [
         # Marks, from standalone to attached
@@ -175,16 +190,19 @@ def get_script(char):
 def get_base(char, script):
     """Returns the base letter and a sort key of the variant: the combining
     marks of the decomposition, or pseudo marks for variants found by name
-    (O WITH STROKE, TURNED A, digraph AE)."""
+    (O WITH STROKE, TURNED A, digraph AE, FINAL KAF)."""
     decomposition = unicodedata.normalize("NFD", char)
     if len(decomposition) > 1 and unicodedata.category(decomposition[0])[0] == "L":
         base, key = get_base(decomposition[0], script)
         return base, key + tuple(ord(mark) for mark in decomposition[1:])
 
-    match = re.fullmatch(
-        r"(\w+) (CAPITAL|SMALL) LETTER (.+?)(?: WITH .*)?",
-        unicodedata.name(char, ""),
-    )
+    name = unicodedata.name(char, "")
+    match = re.fullmatch(r"HEBREW LETTER FINAL (.+)", name)
+    if match:
+        base = unicodedata.lookup("HEBREW LETTER " + match[1])
+        return base, (NAMED_VARIANT + ord(char),)
+
+    match = re.fullmatch(r"(\w+) (CAPITAL|SMALL) LETTER (.+?)(?: WITH .*)?", name)
     if not match:
         return char, ()
     prefix = f"{match[1]} {match[2]} LETTER "
@@ -249,7 +267,7 @@ def get_section(code):
         if block == "Dingbats" and re.search(r"CIRCLED.*\b(DIGIT|NUMBER)\b", name):
             return "Enclosed"
         return section
-    if script in ("Cyrl", "Armn") and category[0] != "L":
+    if script in ("Cyrl", "Armn", "Hebr") and category[0] != "L":
         return f"{script_name} other"
     if category in ("Lm", "Sk"):
         return "Modifier letters"
@@ -257,6 +275,8 @@ def get_section(code):
         if not script_name:
             # MICRO SIGN
             return "Symbols"
+        if script in UNICASE_SCRIPTS:
+            return f"{script_name} letters"
         if category in ("Lu", "Lt"):
             return f"{script_name} uppercase"
         if category == "Ll":
@@ -282,7 +302,7 @@ def get_sort_key(code, section):
         # Group by the letter: LATIN LETTER SMALL CAPITAL L WITH STROKE -> L
         letter = re.search(r"SMALL CAPITAL (?:LETTER )?(\S+)", name)[1]
         return (letter,), (" WITH " in name, code)
-    if section.endswith(("uppercase", "lowercase")):
+    if section.endswith(("uppercase", "lowercase", "letters")):
         script = get_script(char)
         base, key = get_base(char, script)
         base_code = ord(base)
