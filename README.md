@@ -23,7 +23,7 @@ The family excels at evoking retro-futurism, constrained-tech nostalgia, and cle
 - Micro-typography in UI/UX design
 - Branding with a distinct 8/16-bit or vintage electronics vibe
 
-The family provides broad language support, covering the **Latin, Greek, Cyrillic, Armenian and Hebrew (unpointed) scripts** across **975 languages**. Tiny5 goes well beyond them with IPA, mathematical operators, arrows, geometric shapes, dingbats, Braille, block elements and the sextants and much of **Symbols for Legacy Computing**, for a total of **4,129 glyphs**. It also has **small caps** for Latin and Cyrillic.
+The family provides broad language support, covering the **Latin, Greek, Cyrillic, Armenian and Hebrew scripts** across **977 languages**. Tiny5 goes well beyond them with IPA, mathematical operators, arrows, geometric shapes, dingbats, Braille, block elements and the sextants and much of **Symbols for Legacy Computing**, for a total of **4,146 glyphs**. It also has **small caps** for Latin and Cyrillic.
 
 For pixel-perfect results, set the font size to **increments of 6 pt (8 px)**.
 
@@ -49,6 +49,7 @@ All three fonts are also available in [BDF](https://en.wikipedia.org/wiki/Glyph_
 - [FoxHole Guard](https://github.com/foxhole-team/foxhole-guard) - Privacy-focused Android networking app with VPN, Tor, I2P, firewall, DNS filtering, traffic routing, and FoxHole Sentinel
 - [DwarfAI-Miners](https://github.com/JeronimoRepetto/DwarfAI-Miners) - Local desktop panel that turns your AI coding sessions into an isometric dwarf mining colony - watch, message, and manage your agents in real time
 - [Estlcam](https://www.estlcam.de/) - CAM and CNC software ([Video](https://www.youtube.com/shorts/BVJWLOh2CVk))
+- [yami](https://github.com/Trendorin/yami) - A pixel-art desktop for niri, drawn in whole pixels.
 
 ## About
 

@@ -2,7 +2,7 @@
 
 ## 3.003
 
-- Added Hebrew: the 22 letters and 5 final forms, the Yiddish ligatures װ ױ ײ, the yod triangle ׯ, and the punctuation maqaf ־, paseq ׀, sof pasuq ׃, nun hafukha ׆, geresh ׳ and gershayim ״. Like the Hebrew of text-mode code pages, it is unpointed, without vowel points or cantillation marks. Tiny5 Duo doubles the stems of the letters.
+- Added Hebrew: the 22 letters and 5 final forms, the Yiddish ligatures װ ױ ײ, the yod triangle ׯ, the punctuation maqaf ־, paseq ׀, sof pasuq ׃, nun hafukha ׆, geresh ׳ and gershayim ״, and the points (niqqud): the vowel points, dagesh, the shin and sin dots, rafe, meteg and the upper dot, which cover Hebrew and Yiddish. There are no cantillation marks. Tiny5 Duo doubles the stems of the letters.
 - Redrew U+2E10 and U+2E11, which now have their forks.
 
 ## 3.002

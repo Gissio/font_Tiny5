@@ -3,3 +3,4 @@ sources:
   - Tiny5Duo.designspace
 autohintTTF: false
 flattenComponents: false
+buildSmallCap: false

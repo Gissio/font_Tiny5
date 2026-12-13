@@ -10,9 +10,9 @@
 #
 # The copy lives in $BUILD_DIR (default: ~/.cache/wsl-build/<repository name>).
 # It keeps its own venv and generated sources between runs, so make only
-# redoes what changed. build.stamp and the generated sources/*.bdf and
-# sources/*.designspace are copied back here; delete one of them here to make
-# that step run again, as with make itself.
+# redoes what changed. build.stamp and the generated sources/*.bdf,
+# sources/*-anchors.yaml and sources/*.designspace are copied back here; delete
+# one of them here to make that step run again, as with make itself.
 #
 # gftools builder runs ninja with one job per CPU plus two, and a fontmake job
 # can take about 3 GB, which runs WSL out of memory on a machine with many
@@ -43,7 +43,7 @@ mkdir -p "$BUILD_DIR"
 # make's state files (build.stamp and the generated sources) are copied back
 # after each build. One missing here was deleted to force that step and the
 # ones after it, so delete it in the build copy too.
-for state_file in "$BUILD_DIR"/build.stamp "$BUILD_DIR"/sources/*.bdf "$BUILD_DIR"/sources/*.designspace; do
+for state_file in "$BUILD_DIR"/build.stamp "$BUILD_DIR"/sources/*.bdf "$BUILD_DIR"/sources/*-anchors.yaml "$BUILD_DIR"/sources/*.designspace; do
     relative_path="${state_file#"$BUILD_DIR"/}"
     if [ -e "$state_file" ] && [ ! -e "$REPO_DIR/$relative_path" ]; then
         echo "Removing $relative_path from the build copy"
@@ -65,6 +65,7 @@ rsync -a --delete \
     --exclude=/build-wsl.sh \
     --exclude=/out.log \
     --exclude='/sources/*.bdf' \
+    --exclude='/sources/*-anchors.yaml' \
     --exclude='/sources/*.ufo' \
     --exclude='/sources/*.designspace' \
     --exclude=instance_ufos \
@@ -99,7 +100,7 @@ fi
 if [ -e "$BUILD_DIR/build.stamp" ]; then
     rsync -a "$BUILD_DIR/build.stamp" "$REPO_DIR/"
 fi
-source_files=("$BUILD_DIR"/sources/*.bdf "$BUILD_DIR"/sources/*.designspace)
+source_files=("$BUILD_DIR"/sources/*.bdf "$BUILD_DIR"/sources/*-anchors.yaml "$BUILD_DIR"/sources/*.designspace)
 if [ ${#source_files[@]} -gt 0 ]; then
     rsync -a "${source_files[@]}" "$REPO_DIR/sources/"
 fi
@@ -112,6 +113,9 @@ fi
 if [ -d "$BUILD_DIR/documentation" ]; then
     rsync -a --update --exclude='*.py' --exclude=__pycache__ \
         "$BUILD_DIR/documentation/" "$REPO_DIR/documentation/"
+fi
+if [ -d "$BUILD_DIR/tests" ]; then
+    rsync -a --update "$BUILD_DIR/tests/" "$REPO_DIR/tests/"
 fi
 
 echo "Done in $(( $(date +%s) - start )) s"

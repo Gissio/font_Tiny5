@@ -33,7 +33,8 @@ SCRIPT_NAMES = {
     "Hebr": "Hebrew",
 }
 
-# Scripts without case: their letters are one section
+# Scripts without case: their letters are one section, and their marks get
+# their own section
 UNICASE_SCRIPTS = {"Hebr"}
 
 # First letter and last letter of each script's basic alphabet: base letters in
@@ -94,7 +95,7 @@ POWERLINE_NAMES = {
 def get_script_sections(script, script_name):
     """Returns the letter sections of a script, in page order."""
     if script in UNICASE_SCRIPTS:
-        kinds = ("letters", "other")
+        kinds = ("letters", "marks", "other")
     else:
         kinds = ("uppercase", "lowercase", "small capitals", "other")
     return [f"{script_name} {kind}" for kind in kinds]
@@ -237,6 +238,8 @@ def get_section(code):
     if category == "Sc":
         return "Currency"
     if category[0] == "M":
+        if script in UNICASE_SCRIPTS:
+            return f"{script_name} marks"
         return "Combining marks"
     if code < 0x80:
         if category[0] == "L":
