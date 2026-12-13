@@ -1,0 +1,95 @@
+# Anchors that replace the rules of scripts/build-anchors.py, which writes
+# Tiny5Duo-anchors.yaml from the .kbitx source and this file.
+# The position is given in pixel units, relative to the glyph's origin
+# (bottom-left corner). A precomposed letter follows the column of its base
+# letter, so an override of "J" also moves the marks of "Ĵ".
+custom_anchors:
+  # Latin: over the stem, or under the hook
+  "J": # Capital j
+    "top": [4, 6]
+  "\u0111": # Small d with stroke
+    "top": [2, 7]
+    "bottom": [2, -1]
+  "\u0197": # Capital i with stroke
+    "ogonek": [0, 0]
+  "\u019d": # Capital n with left hook
+    "top": [4, 6]
+    "bottom": [4, -2]
+  "\u0237": # Small dotless j
+    "top": [2, 5]
+    "bottom": [2, -2]
+  "\u0268": # Small i with stroke
+    "ogonek": [2, 0]
+  "\u029b": # Small capital g with hook
+    "top": [2, 6]
+    "bottom": [2, -1]
+
+  # Latin small caps
+  "uhorn.sc": # Small capital u with horn
+    "top": [2, 5]
+    "bottom": [2, -1]
+  "uni0272.sc": # Small capital n with left hook
+    "top": [4, 5]
+    "bottom": [4, -2]
+
+  # Spacing marks with a combining mark above them
+  "\u1fbf": # Greek psili
+    "top": [3, 4]
+  "\u1ffe": # Greek dasia
+    "top": [3, 4]
+
+  # Hebrew. Dagesh (center) moves clear of the strokes where the letter has
+  # room; holam (topLeft) goes above the ascender of lamed.
+  "\u05d0": # Alef
+    "center": [3, 3]
+  "\u05d1": # Bet
+    "center": [0, 1]
+  "\u05d2": # Gimel
+    "center": [4, 2]
+  "\u05d3": # Dalet
+    "center": [1, 1]
+  "\u05d4": # He
+    "center": [2, 1]
+  "\u05d5": # Vav
+    "center": [0, 1]
+  "\u05d6": # Zayin
+    "center": [0, 1]
+  "\u05d7": # Het
+    "center": [2, 1]
+  "\u05d8": # Tet
+    "center": [2, 3]
+  "\u05d9": # Yod
+    "center": [1, 0]
+  "\u05da": # Final kaf
+    "center": [2, 1]
+  "\u05db": # Kaf
+    "center": [0, 1]
+  "\u05dc": # Lamed
+    "center": [0, 1]
+    "topLeft": [0, 6]
+  "\u05df": # Final nun
+    "center": [-1, 1]
+  "\u05e0": # Nun
+    "center": [0, 2]
+  "\u05e2": # Ayin
+    "center": [3, 3]
+  "\u05e3": # Final pe
+    "center": [0, 0]
+  "\u05e5": # Final tsadi
+    "center": [5, 0]
+  "\u05e6": # Tsadi
+    "center": [5, 1]
+  "\u05e7": # Qof
+    "center": [2, 1]
+  "\u05e8": # Resh
+    "center": [2, 1]
+
+  # The dotted circle and the spaces: a mark on its own. The shin dot
+  # (topRight) sits over the top pixel of the circle.
+  "\u25cc": # Dotted circle
+    "horn": [4, 3]
+    "topRight": [2, 5]
+  " ": # Space
+    "topRight": [2, 5]
+  "\u00a0": # No-break space
+    "topRight": [2, 5]
