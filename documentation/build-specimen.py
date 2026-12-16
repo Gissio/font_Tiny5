@@ -1215,7 +1215,7 @@ TERMINAL_LINES = [
     "",
     "$ fc-query --brief Tiny5",
     "    family: \"Tiny5\"",
-    "    glyphs: 4146",
+    "    glyphs: 4044",
     "    languages: 977",
     "    axes: weight width italic round bleed jitter",
     "    pixel-perfect render: multiples of 6 pt (8 px)",
